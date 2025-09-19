@@ -1,0 +1,92 @@
+.team .team-icon li{
+    width: 30px; 
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.team .team-icon li:hover{
+    width: max-content;
+}
+
+.team .team-icon  li:hover a i{
+    animation: icon 0.3s linear;
+}
+
+@keyframes icon{
+    0%{
+        rotate: 0deg;
+    }
+    100%{
+        rotate: 360deg;
+    }
+}
+
+.team .team-icon  li:hover{
+    width: 120px;
+}
+
+.contact{
+    background-image: url('../images/bg3.png');
+    background-size: cover;
+    background-position: top;
+}
+
+.contact ul li a:hover i{
+    animation: socialicon 0.2s linear;
+}
+
+.contact ul li a:hover .fa-rss{
+    background-color: orange;
+    color:#fff;
+}
+
+@keyframes socialicon{
+    0%{
+        transform: translateY(100%);
+    }
+
+    100%{
+        transform: translateY(0%);
+    }
+}
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    gap: 8px;
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+}
+
+.div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+    grid-column-start: 3;
+}
+
+.div3 {
+    grid-column: span 4 / span 4;
+    grid-row: span 5 / span 5;
+    grid-column-start: 1;
+    grid-row-start: 5;
+}
+
+.div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 6 / span 6;
+    grid-column-start: 5;
+    grid-row-start: 1;
+}
+
+.div5 {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+    grid-column-start: 5;
+    grid-row-start: 7;
+}
+        
